@@ -77,7 +77,7 @@ class Automatic_Upgrader_Skin extends WP_Upgrader_Skin {
 		} elseif ( is_array( $feedback ) ) {
 			return;
 		} else {
-			$string = $feedback;
+			$string = (string) $feedback;
 		}
 
 		if ( ! empty( $this->upgrader->strings[ $string ] ) ) {
